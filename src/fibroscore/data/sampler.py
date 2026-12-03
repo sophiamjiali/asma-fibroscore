@@ -12,6 +12,8 @@ import pandas as pd
 from torch.utils.data import Sampler
 
 
+# =====| Class Definition |===================================================
+
 class PositiveWeightedSampler(Sampler):
     """
     Patient-balanced positive oversampling sampler for vessel segmentation.
